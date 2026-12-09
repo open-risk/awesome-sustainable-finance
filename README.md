@@ -144,6 +144,7 @@ Other specific carbon foot-printing methodologies (not EEIO or LCA framework rel
 - [Node Carbon](https://github.com/sumn2u/node-carbon) - A Node Package for Measuring Carbon Footprints.
 - [OpenClimate](https://github.com/Open-Earth-Foundation/OpenClimate) - A data utility for tracking climate action.
 - [CityCatalyst](https://github.com/Open-Earth-Foundation/CityCatalyst) - Open Source carbon accounting for cities.
+- [NIA Env Dashboard](https://github.com/gmltks4240/nia-env-dashboard) - Open source greenhouse gas and energy accounting for public sector organizations (Scope 1/2 inventory with year-end target projection).
 - [emission budgets](https://github.com/floriandierickx/emission-budgets) - visualising country-specific carbon budgets
 - [GHG Country Sector](https://github.com/martindaniel4/ghg_country_sector) - Visualization of Greenhouse Gas emissions by Country and Sector
 
