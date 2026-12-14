@@ -217,7 +217,7 @@ This section collects _open data_ sources distributing data that are relevant di
 - [Green Steel Tracker](https://www.industrytransition.org/green-steel-tracker/) - LeadIT dataset (CC BY), updated three times a year, tracking low-carbon steel projects with technologies able to reach 85% emissions reduction (below 300 kg CO2 per tonne of steel).
 - [EU ETS](https://www.eea.europa.eu/en/datahub/datahubitem-view/98f04097-26de-4fca-86c4-63834818c0c0) - EEA dataset and [data viewer](https://www.eea.europa.eu/en/analysis/maps-and-charts/emissions-trading-viewer-1-dashboards) of EU ETS verified emissions, allowances and surrendered units, compiled from the European Commission's [Union Registry](https://union-registry-data.ec.europa.eu/report/welcome).
 - [Climate TRACE](https://climatetrace.org/data) - Open inventory of greenhouse gas emissions by country, sector and emitting asset, including steel, cement and petrochemical production (CC BY 4.0, with a public API in beta)
-- [SAEF](https://github.com/guillermollopis/soma-ai-emission-factors) - Energy, CO2e and water emission factors per AI inference request, by model class and cloud region (peer reviewed; v3.0.0 CC BY 4.0)
+- [SAEF](https://github.com/guillermollopis/soma-ai-emission-factors) - Estimated energy, CO2e and water emission factors per token for AI inference, by model class and cloud region (peer reviewed; v3.2.0 and earlier CC BY 4.0, later releases non-commercial licence, each CC BY 4.0 six months after publication)
   
 ## Energy System
 
