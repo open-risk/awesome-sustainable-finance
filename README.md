@@ -234,6 +234,7 @@ This section collects _open data_ sources distributing data that are relevant di
 - [PyPSA](https://github.com/PyPSA/PyPSA) - Python for Power System Analysis: an open-source toolbox for simulating and optimizing modern energy and power systems with variable renewable generation.
 - [OEMOF](https://github.com/oemof/oemof) - Open Energy Modelling Framework - Python toolbox for energy system modelling and optimisation
 - [Fingrid Grid Signals](https://github.com/itulo/eu-nordic-open-data-mcp/tree/main/tools/fingrid-grid-signals) - Open-source (MIT) tool for official Fingrid open data (CC BY 4.0) on the Finnish power grid: real-time CO2 emission intensity, consumption, generation, wind and solar forecasts, and low-carbon hour signals
+- [uk-solar-arrow](https://github.com/TaroSchenker/uk-solar-arrow) - Open-source (MIT) Apache Arrow and GeoParquet v1.1.0 datasets and Python loader for UK rooftop/commercial solar PV yield scenarios (14,520 rows across 121 postcode areas) and DESNZ REPD Q3 2026 regional planning summaries (UK OGL v3.0), published by SolarGridCheck.
   
 ## Other Sustainability Data
 
