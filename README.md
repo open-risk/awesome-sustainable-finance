@@ -241,6 +241,7 @@ This section collects _open data_ sources distributing data that are relevant di
 
 - [SDG Data Repository (UK)](https://github.com/ONSdigital/sdg-data) - Data repository for SDGs
 - [ORGEL Sustainability Report Index](https://reports.orgel.us/developers) - The latest sustainability report of every S&P 500 company (report name, year, link) as open data: CSV, JSON and an API. CC BY 4.0.
+- [OffsetMap Open Data](https://github.com/offsetmap/carbon-registry-open-data) - Voluntary carbon market credits issued and retired by registry and year, and project counts by type, as CSV (CC BY 4.0, reshaped from Berkeley VROD); project pages at [offsetmap.com](https://offsetmap.com/carbon-projects)
 
 # Related Domains
 
