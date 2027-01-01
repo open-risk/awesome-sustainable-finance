@@ -161,6 +161,7 @@ Models and Frameworks that indirectly support sustainable finance by helping tra
 - [FLOWSA](https://github.com/USEPA/flowsa) - Library that attributes resource use, waste, emissions, and loss to economic sectors
 - [material-composition-lca](https://github.com/levonamatuni/material-composition-lca) - Estimating material composition of products using LCI databases
 - [pymfa2](https://bitbucket.org/Xeelk/pymfa2/src/master/) - A probabilistic dynamic material flow analysis tool
+- [eu-packaging-epr-toolkit](https://github.com/ww1049282751/eu-packaging-epr-toolkit) - Open JSON datasets (EU 97/129/EC, DE LUCID, FR CITEO, EU-27 thresholds, PPWR) and zero-dependency Node.js/Python CLI for packaging material-flow and EPR compliance calculations.
 
 ## Social Finance
 
