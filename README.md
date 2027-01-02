@@ -154,6 +154,7 @@ Models and Frameworks that indirectly support sustainable finance by helping tra
 
 - [pycirk](https://bitbucket.org/CML-IE/pycirk/src/master/) - A python package to model Circular Economy policy and technological interventions in Environmentally Extended Input-Output Analysis starting from SUTs.
 - [ODYM](https://github.com/IndEcol/ODYM) - Open Dynamic Material Systems Model.
+- [eu-battery-passport-annex-xiii-validator](https://github.com/torkild-alstad/eu-battery-passport-annex-xiii-validator) - Zero-dependency MIT JSON Schema (2023-1542-annex-xiii-v1), Python/Node CLI validator, and GS1 Digital Link URI builder for Regulation (EU) 2023/1542 battery passports.
 - [brightway-lca](https://github.com/brightway-lca/brightway2) - Brightway2 is a framework for advanced life cycle assessment calculations. 
 - [open supply chains](https://github.com/supplychainstudies/OpenSupplyChains) - Open source codebase behind Sourcemap that allows anyone to visualize and analyze supply chains.
 - [PV ICE](https://github.com/NREL/PV_ICE) - An open-source tool to quantify Solar Photovoltaics (PV) Energy and Mass Flows in the Circular Economy, from a Reliability and Lifetime approach.
